@@ -17,6 +17,7 @@ public class Order {
 		if (product == null || product.toString().trim().isEmpty()) {
 			throw new IllegalArgumentException("Error adding item, product can't be empty");
 		}
+		
 		if (quantity <= 0) {
 			throw new IllegalArgumentException("Error adding item, quantity must be > 0");
 		}

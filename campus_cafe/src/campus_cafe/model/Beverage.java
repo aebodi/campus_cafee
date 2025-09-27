@@ -27,9 +27,9 @@ public class Beverage extends Product{
 	
 	@Override
 	public BigDecimal price() {
-		BigDecimal p = getBasePrice();
+		BigDecimal finalPrice = getBasePrice();
 		BigDecimal m = size.getMultiplier();
-		p = p.multiply(m);
-		return p;
+		finalPrice = finalPrice.multiply(m);
+		return finalPrice;
 	}
 }
