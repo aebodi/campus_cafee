@@ -10,6 +10,8 @@ public class Food extends Product{
 		this(id, name, basePrice, false);
 	}
 	
+	
+	// Meaningless
 	public Food(String id, String name, BigDecimal basePrice, boolean extraCheese) {
 		super(id, name, basePrice);
 		this.extraCheese = extraCheese;
@@ -25,11 +27,11 @@ public class Food extends Product{
 	
 	@Override
 	public BigDecimal price() {
-		BigDecimal p = getBasePrice();
+		BigDecimal finalPrice = getBasePrice();
 		if (extraCheese) {
-			p = p.add(extraCheeseCharge);
+			finalPrice = finalPrice.add(extraCheeseCharge);
 		}
-		return p;
+		return finalPrice;
 	}
 	
 }

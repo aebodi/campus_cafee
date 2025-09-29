@@ -21,7 +21,7 @@ public class Menu {
 	}
 	
 	public Product getProductByIndex(int index) {
-		if (index < 0 || index > products.size()) {
+		if (index < 0 || index > products.size() - 1) {
 			throw new IndexOutOfBoundsException("Invalid Menu Index");
 		}
 		return products.get(index);
